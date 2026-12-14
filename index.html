@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شرکت آریا | خدمات تخصصی</title>
+
+    <style>
+    </style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h2>شرکت آریا</h2>
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#about">درباره ما</a>
+        <a href="#services">خدمات</a>
+        <a href="#contact">تماس</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>به شرکت آریا خوش آمدید</h1>
+    <img src="hero-image.jpg" alt="طراحی سایت و خدمات دیجیتال" class="hero-image">
+    <p>ارائه دهنده خدمات تخصصی با بالاترین کیفیت</p>
+    <a href="#services" class="btn">مشاهده خدمات</a>
+</div>
+
+<section id="about">
+    <h2>درباره شرکت ما</h2>
+    <p>
+        ما با سال‌ها تجربه و تیمی متخصص،
+        بهترین خدمات را به مشتریان خود ارائه می‌دهیم.
+    </p>
+</section>
+
+<section id="services">
+    <h2>خدمات ما</h2>
+ <div class="services">
+        <div class="card">
+            <div class="card-icon">💼</div>
+            <h3>مشاوره تخصصی</h3>
+            <p>ارائه مشاوره حرفه‌ای برای کسب‌وکارها.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💻</div>
+            <h3>طراحی سایت</h3>
+            <p>طراحی وب‌سایت‌های مدرن و حرفه‌ای.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🎧</div>
+            <h3>پشتیبانی</h3>
+            <p>پشتیبانی و خدمات پس از فروش.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 style="color: black;">تماس با ما</h2>
+    <form id="contactForm" novalidate>
+       <input type="text" id="userName" placeholder="نام شما" required> 
+        <input type="email" id="userEmail" placeholder="ایمیل شما" required>
+<textarea id="userMessage" placeholder="پیام شما" rows="5" required style="resize: none;"></textarea>
+
+        <button type="submit">ارسال پیام</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>تمامی حقوق متعلق به شرکت آریا است © 2026</p>
+</footer>
+<button id="backToTop">⬆</button>
+<script src="script.js"></script>
+</body>
+</html>

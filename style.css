@@ -1,0 +1,922 @@
+body {
+    background: linear-gradient(135deg, #442f2f, #4953e0);
+}
+header h2 {color: #C69A55;}
+  #about{  background: linear-gradient(135deg, #4d3535, #474fc5); color: white;}
+  /* طراحی لوکس شرکت آریا */
+
+body {
+    background-color: #F5F1E8;
+    color: #263445;
+}
+
+header {
+    background-color: #142B4A;
+}
+
+.hero {
+    background: linear-gradient(135deg, #142B4A, #263F5E);
+}
+
+#about {
+    background: linear-gradient(135deg, #4d3535, #474fc5);
+    color: white;
+}
+
+#services {
+    background-color: #ffffff;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E8DFC9;
+}
+
+button, .btn {
+    background-color: #C69A55;
+    color: white;
+}
+
+footer {
+    background-color: #142B4A;
+    color: white;
+}
+
+:root {
+  /* رنگ‌های اصلی */
+  --primary: #14213D;
+  --secondary: #1D3557;
+  --accent: #2EC4B6;
+
+  /* رنگ پس‌زمینه */
+  --background: #F8FAFC;
+  --surface: #FFFFFF;
+
+  /* رنگ متن */
+  --text-primary: #14213D;
+  --text-secondary: #64748B;
+
+  /* رنگ حاشیه‌ها */
+  --border: #E2E8F0;
+
+  /* رنگ وضعیت‌ها */
+  --success: #16A34A;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+
+  /* سایه */
+  --shadow: 0 4px 20px rgba(20, 33, 61, 0.08);
+
+  /* گردی گوشه‌ها */
+  --radius: 12px;
+}
+
+/* استایل عمومی */
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: sans-serif;
+}
+
+/* دکمه اصلی */
+button,
+.btn-primary {
+  background: var(--primary);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius);
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+/* دکمه تأکیدی */
+.btn-accent {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+/* کارت‌ها */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+/* هدر */
+header {
+  background: var(--primary);
+  color: #FFFFFF;
+}
+
+/* لینک‌ها */
+a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+/* ورودی‌ها */
+input,
+textarea,
+select {
+  background: var(--surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* متن توضیحات */
+.text-muted {
+  color: var(--text-secondary);
+}
+#about {
+    background: linear-gradient(135deg, #142B4A, #263F5E);
+    color: #FFFFFF;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+#about h2 {
+    color: #C69A55;
+    font-size: 28px;
+}
+
+#about p {
+    color: #FFFFFF;
+}
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E8DFC9;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(20, 43, 74, 0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(20, 43, 74, 0.15);
+}
+
+.card h3 {
+    color: #142B4A;
+}
+
+.card p {
+    color: #526174;
+}
+button, .btn {
+    background: #C69A55;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background: #142B4A;
+    transform: translateY(-3px);
+}
+header {
+    background-color: #FFFFFF;
+    color: #142B4A;
+}
+
+header h2 {
+    color: #142B4A;
+}
+
+header nav a {
+    color: #142B4A;
+}
+/* تنظیمات نمایش در موبایل */
+@media (max-width: 768px) {
+
+    .services {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+}
+#about {
+    background: linear-gradient(135deg, #142B4A, #263F5E);
+    color: white;
+}
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, sans-serif;
+            background: #fff3f3;
+            color: #c5c5c5;
+            line-height: 1.8;
+        }
+        header {
+            background: #4c2cd857;
+            color: rgb(170, 170, 170);
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: rgb(209, 208, 208);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .hero {
+            background: linear-gradient(135deg, #4d3535, #474fc5);
+            color: rgb(250, 250, 250);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 30px;
+            background: #f0f0f0;
+            color: #000000;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: rgb(228, 222, 222);
+            padding: 30px;
+            border-radius: 12px;
+            width: 280px;
+            box-shadow: 0 4px 15px #0001;
+        }
+
+        .card h3 {
+            color: #1b399b;
+            margin-bottom: 15px;
+        }
+
+        .contact {
+            background:linear-gardient(135deg, #4d3535, #474fc5); color: rgb(0, 0, 0);
+        }
+
+        input, textarea {
+            width: 100%;
+            max-width: 500px;
+            padding: 12px;
+            margin: 10px auto;
+            display: block;
+            border: 1px solid #0e0d0d;
+            border-radius: 6px;
+            font-family: inherit;
+        }
+
+        button {
+            background: #C69A55;
+            color: white;
+            padding: 12px 35px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #0e1216;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+        }
+        #contact h2 {
+    color: #000000 !important;
+}
+.contact input,
+.contact textarea {
+    background-color: #FFFFFF;
+    border: 1px solid #E8DFC9;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 15px;
+}
+.contact input:focus,
+.contact textarea:focus {
+    outline: none;
+    border-color: #C69A55;
+    box-shadow: 0 0 8px rgba(198, 154, 85, 0.3);
+}
+.contact button {
+    background: #C69A55;
+    color: #FFFFFF;
+    padding: 14px 35px;
+    border-radius: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact button:hover {
+    background: #142B4A;
+    transform: translateY(-3px);}
+    header {
+ background: #142B4A;
+ color: #FFFFFF;
+ padding: 20px 8%;
+}
+
+header h2 {color: #C69A55;
+}
+header nav a {
+color:#C69A55; transition: 0.3s ease;
+}
+
+header nav a:hover {
+ color: rgb(255, 255, 255);
+}
+#welcomeMessage{color: #C69A55; font-size: 18px; font: weight 10px;; margin-top: 15px;}
+#welcomeMwssage.active { color: #C69A55;}
+#services h2{color: black !important;}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(198, 154, 85, 0.6);
+}
+#formMessage {
+    color: green;
+    font-size: 16px;
+    margin-top: 15px;
+}
+.hero-image {
+    width: 500px;
+    max-width: 90%;
+    border-radius: 15px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+/* طراحی جدید بخش اول سایت */
+.hero {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 8%;
+    overflow: hidden;
+    color: white;
+}
+
+/* تصویر پس زمینه */
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    border-radius: 0;
+    z-index: 0;
+    animation: none;
+}
+/* لایه تیره روی تصویر */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 20, 45, 0.68);
+    z-index: 1;
+}
+
+/* نوشته ها و دکمه */
+.hero > :not(.hero-image) {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 38px;
+}
+
+.hero p {
+    color: white;
+    font-size: 19px;
+    margin: 20px 0;
+}
+   #services {
+    background-image: url("services.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 8%;
+    text-align: center;
+    position: relative;
+}
+#services::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 20, 45, 0.65);
+    z-index: 0;
+}
+#services > * {
+    position: relative;
+    z-index: 1;
+}
+#services h2 {
+    color:white;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+/* تغییر رنگ نوار بالای سایت */
+header {
+    background: white !important;
+    color: #C69A55;
+}
+
+header a {
+    color: #C69A55 !important;
+}
+
+/* تغییر رنگ بخش درباره ما */
+#about {
+    background: white !important;
+    color: black !important;
+}
+
+#about h2 {
+    color: #C69A55 !important;
+}
+
+#about p {
+    color: black !important;
+}
+/* طراحی حرفه‌ای بخش خدمات */
+#services {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 20%, #34516d, transparent 35%),
+        radial-gradient(circle at 85% 80%, #594323, transparent 35%),
+        linear-gradient(135deg, #08172b, #142B4A);
+    padding: 80px 8%;
+    text-align: center;
+}
+
+#services h2 {
+    color: white !important;
+    font-size: 34px;
+    margin-bottom: 45px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(198, 154, 85, 0.6);
+    border-radius: 24px;
+    padding: 30px 20px;
+    color: white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: #E6B866;
+    box-shadow: 0 15px 35px rgba(198, 154, 85, 0.4);
+}
+.card h3 {
+    color: #E6B866;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+.card p {
+    color: white;
+    line-height: 2;
+    font-size: 15px;
+    margin-top: 12px;
+}
+.card-icon {
+    font-size: 48px;
+    margin-bottom: 18px;
+    background: rgba(198, 154, 85, 0.15);
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.card {
+    animation: fadeInUp 0.8s ease both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px) {
+    #services {
+        padding: 50px 5%;
+    }
+
+    #services h2 {
+        font-size: 27px;
+    }
+
+    .card {
+        padding: 25px 15px;}
+html { scroll-behavior: smooth; }
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #C69A55;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1000;
+}
+textarea {
+    resize: none  !important;}
+}
+/* تنظیمات نمایش در موبایل */
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 10px;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .btn {
+        font-size: 17px;
+        padding: 15px 25px;
+    }
+
+    #backToTop {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        font-size: 22px;
+        padding: 0;
+        right: 15px;
+        bottom: 85px;
+    }
+}
+/* بهینه‌سازی نمایش در موبایل */
+@media (max-width: 600px) {
+    .hero {
+        min-height: 430px;
+        padding: 40px 5%;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero .btn {
+        font-size: 16px;
+        padding: 14px 25px;
+    }
+
+    #services {
+        padding: 45px 5%;
+    }
+
+.card {
+    flex: 0 0 calc((100% - 16px) / 3);
+    aspect-ratio: 1 / 1;
+    align-self: flex-start;
+    height: auto;
+    box-sizing: border-box;
+    padding: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+    .card-icon {
+        font-size: 40px;
+    }
+}
+
+/* دکمه برگشت به بالا */
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #C69A55;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+@media (max-width: 768px) {
+    #backToTop {
+        display: none;
+    }
+}
+@media (max-width: 768px) {
+    .hero {
+        min-height: 400px;
+        padding: 35px 5%;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+@media (max-width: 768px) {}
+        .services {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 8px;
+    direction: rtl;
+}
+
+    .card {
+        flex: 0 0 calc((100% - 16px) / 3);
+        padding: 15px 5px;
+    }
+
+    .card-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 28px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+
+    .card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+    /* تنظیم کارت‌های خدمات در دسکتاپ */
+@media (min-width: 769px) {
+    .services {
+        max-width: 900px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .services .card {
+        aspect-ratio: 1 / 1;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .services .card p {
+        font-size: 18px;
+        line-height: 2;
+    }
+}
+
+/* تنظیم کارت‌های خدمات در موبایل */
+@media (max-width: 600px) {
+    .services {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .services .card {
+        width: 100%;
+        min-width: 0;
+        aspect-ratio: 1 / 1;
+        box-sizing: border-box;
+        padding: 8px 4px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .services .card h3 {
+        font-size: 13px;
+    }
+
+    .services .card p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .services .card-icon {
+        font-size: 24px;
+        width: 45px;
+        height: 45px;
+    }
+}
+@media (max-width: 600px) {
+    .services {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .services .card {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        aspect-ratio: 1 / 1;
+        padding: 8px 4px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .services .card h3 {
+        font-size: 13px;
+    }
+
+    .services .card p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .services .card-icon {
+        font-size: 24px;
+    }
+}
+/* اصلاح نهایی کارت‌های خدمات موبایل */
+@media screen and (max-width: 600px) {
+
+    #services .services {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        align-items: start !important;
+        gap: 8px !important;
+    }
+
+    #services .services .card {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 1 / 1 !important;
+        padding: 5px  !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    #services .card h3 {
+        font-size: 12px !important;
+        margin: 5px 0 !important;
+    }
+
+    #services .card p {
+        font-size: 10px !important;
+        line-height: 1.4 !important;
+        margin: 3px 0 !important;
+        transform: translateY(-10px) !important;
+    }
+
+    #services .card-icon {
+        width: 35px !important;
+        height: 35px !important;
+        font-size: 20px !important;
+        margin-bottom: 5px !important;
+        transform: translateY(5px) !important;
+    }
+}
